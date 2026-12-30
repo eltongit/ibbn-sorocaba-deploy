@@ -1,0 +1,1 @@
+@media (prefers-reduced-motion:no-preference){.transicao-pagina{animation:.24s cubic-bezier(.22,1,.36,1) entrada-pagina}}@keyframes entrada-pagina{0%{opacity:.8;transform:translateY(12px)}to{opacity:1;transform:none}}
